@@ -8,6 +8,12 @@ import plotly.express as px
 import plotly.graph_objects as go
 from datetime import datetime, timedelta
 import random
+st.set_page_config(
+    page_title="AI Crime Sentinel - Coimbatore",
+    page_icon="icon.png",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
 
 # ---------------- CONFIG & STYLING ----------------
 st.set_page_config(page_title="AI Crime Sentinel - Coimbatore", layout="wide", initial_sidebar_state="expanded")
@@ -360,6 +366,7 @@ filtered    = data[mask].copy()
 crime_count = filtered.groupby("Area").size()
 
 # ── Header ────────────────────────────────────────────────────────────────────
+st.image("icon.png", width=120)
 st.markdown("# 🚔 AI CRIME SENTINEL")
 st.markdown(
     '<div style="font-family:\'Share Tech Mono\',monospace;font-size:11px;'
