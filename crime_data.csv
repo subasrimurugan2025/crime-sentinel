@@ -1,0 +1,97 @@
+Area,Crime,Latitude,Longitude,Date,Time,Severity,Status
+Gandhipuram,Assault,11.016794,76.977909,2024-01-13,18:15,High,Open
+Gandhipuram,Assault,11.021084,76.973684,2024-12-12,18:34,High,Open
+Gandhipuram,Eve Teasing,11.014172,76.968372,2024-01-17,01:13,Medium,Open
+Gandhipuram,Robbery,11.012997,76.976894,2024-10-14,08:41,High,Resolved
+Gandhipuram,Eve Teasing,11.019513,76.974997,2024-04-22,14:17,Medium,Resolved
+Gandhipuram,Robbery,11.012547,76.978139,2024-03-22,18:21,High,Open
+Gandhipuram,Chain Snatching,11.022289,76.969048,2024-06-21,06:24,High,Open
+Gandhipuram,Theft,11.014482,76.968701,2024-11-05,10:02,Medium,Resolved
+Gandhipuram,Assault,11.015951,76.972797,2024-07-12,04:18,High,Resolved
+Gandhipuram,Theft,11.017483,76.969995,2024-10-22,08:04,Medium,Open
+Ukkadam,Chain Snatching,10.993442,76.957174,2024-05-28,23:54,High,Open
+Ukkadam,Assault,10.989606,76.959896,2024-07-13,11:40,High,Resolved
+Ukkadam,Burglary,10.991573,76.964922,2024-07-08,12:42,High,Open
+Ukkadam,Assault,10.988496,76.961671,2024-11-07,17:34,High,Resolved
+Ukkadam,Burglary,10.993209,76.956057,2024-08-24,13:59,High,Under Investigation
+Ukkadam,Chain Snatching,10.993391,76.957546,2024-12-16,12:49,High,Resolved
+Ukkadam,Chain Snatching,10.986881,76.966887,2024-01-17,19:25,High,Open
+Ukkadam,Chain Snatching,10.997688,76.965201,2024-10-17,20:20,High,Open
+Ukkadam,Vandalism,10.989755,76.956672,2024-07-21,21:41,Low,Under Investigation
+Town Hall,Vehicle Theft,11.000711,76.962982,2024-03-12,10:35,Medium,Under Investigation
+Town Hall,Eve Teasing,10.993964,76.963642,2024-10-25,13:14,Medium,Resolved
+Town Hall,Burglary,10.992913,76.968612,2024-09-17,15:48,High,Open
+Town Hall,Assault,10.995605,76.96565,2024-03-19,17:50,High,Under Investigation
+Town Hall,Assault,10.996241,76.963941,2024-07-16,13:29,High,Under Investigation
+Town Hall,Robbery,10.999061,76.959918,2024-12-14,18:43,High,Resolved
+Town Hall,Vehicle Theft,11.004135,76.967002,2024-11-24,12:18,Medium,Under Investigation
+Town Hall,Vandalism,11.003774,76.968438,2024-01-02,22:56,Low,Resolved
+RS Puram,Burglary,11.010075,76.956262,2024-09-16,21:55,High,Under Investigation
+RS Puram,Chain Snatching,11.003962,76.947552,2024-03-19,13:10,High,Under Investigation
+RS Puram,Robbery,11.003443,76.949104,2024-11-02,12:01,High,Open
+RS Puram,Theft,11.007564,76.948456,2024-06-06,10:15,Medium,Resolved
+RS Puram,Assault,11.012845,76.949481,2024-02-13,18:52,High,Open
+RS Puram,Burglary,11.006271,76.951712,2024-03-06,17:35,High,Open
+RS Puram,Eve Teasing,11.004591,76.954826,2024-04-18,21:48,Medium,Resolved
+Race Course,Chain Snatching,10.997095,76.973243,2024-06-08,13:42,High,Under Investigation
+Race Course,Vandalism,11.005467,76.963785,2024-09-21,14:15,Low,Open
+Race Course,Theft,10.996266,76.971186,2024-01-11,16:14,Medium,Under Investigation
+Race Course,Robbery,11.004682,76.970148,2024-02-06,18:03,High,Open
+Race Course,Robbery,11.005455,76.962289,2024-06-18,04:15,High,Open
+Race Course,Vandalism,11.000502,76.96279,2024-04-19,16:46,Low,Resolved
+Race Course,Vandalism,11.006557,76.96888,2024-05-04,19:51,Low,Under Investigation
+Peelamedu,Vehicle Theft,11.029471,76.996963,2024-02-19,17:22,Medium,Under Investigation
+Peelamedu,Vandalism,11.029232,77.000102,2024-01-28,17:41,Low,Open
+Peelamedu,Vandalism,11.034255,77.003851,2024-06-22,19:06,Low,Open
+Peelamedu,Theft,11.036147,77.001867,2024-10-01,14:27,Medium,Open
+Peelamedu,Vandalism,11.026935,77.004759,2024-05-07,20:04,Low,Under Investigation
+Peelamedu,Robbery,11.034629,77.002935,2024-02-20,02:34,High,Resolved
+Singanallur,Vehicle Theft,11.003952,77.027726,2024-05-01,07:31,Medium,Under Investigation
+Singanallur,Vandalism,11.000973,77.02693,2024-01-31,07:00,Low,Resolved
+Singanallur,Eve Teasing,10.995005,77.023095,2024-08-20,11:44,Medium,Resolved
+Singanallur,Robbery,10.995077,77.029437,2024-12-04,18:09,High,Open
+Singanallur,Theft,10.998472,77.027903,2024-01-30,16:34,Medium,Open
+Saibaba Colony,Eve Teasing,11.037391,76.942392,2024-01-30,02:30,Medium,Under Investigation
+Saibaba Colony,Robbery,11.031425,76.948467,2024-03-21,03:32,High,Open
+Saibaba Colony,Theft,11.029246,76.940324,2024-02-05,17:43,Medium,Resolved
+Saibaba Colony,Vandalism,11.029977,76.941335,2024-03-02,22:36,Low,Open
+Saibaba Colony,Robbery,11.037656,76.949097,2024-01-21,17:26,High,Under Investigation
+Ganapathy,Robbery,11.045801,76.994658,2024-09-24,12:16,High,Open
+Ganapathy,Eve Teasing,11.047844,76.986439,2024-05-02,10:08,Medium,Under Investigation
+Ganapathy,Eve Teasing,11.048911,76.990672,2024-08-22,12:48,Medium,Resolved
+Ganapathy,Vehicle Theft,11.047889,76.994953,2024-08-22,17:36,Medium,Resolved
+Podanur,Vehicle Theft,10.971216,76.978821,2024-10-02,09:16,Medium,Open
+Podanur,Eve Teasing,10.970135,76.982625,2024-02-05,20:23,Medium,Open
+Podanur,Vandalism,10.977216,76.987829,2024-10-05,18:39,Low,Resolved
+Podanur,Robbery,10.967483,76.983629,2024-01-05,17:35,High,Open
+Kuniyamuthur,Vehicle Theft,10.958409,76.951765,2024-03-09,10:56,Medium,Open
+Kuniyamuthur,Robbery,10.954838,76.953151,2024-03-20,11:38,High,Open
+Kuniyamuthur,Eve Teasing,10.964715,76.952978,2024-04-14,18:54,Medium,Open
+Kuniyamuthur,Vandalism,10.959625,76.957536,2024-05-08,21:54,Low,Open
+Vadavalli,Vandalism,11.008364,76.905661,2024-05-21,02:21,Low,Resolved
+Vadavalli,Eve Teasing,11.015549,76.897021,2024-03-23,18:35,Medium,Resolved
+Vadavalli,Robbery,11.009967,76.897611,2024-01-05,06:56,High,Under Investigation
+Vadavalli,Theft,11.007418,76.894443,2024-10-06,02:23,Medium,Under Investigation
+Thudiyalur,Theft,11.081215,76.939532,2024-08-08,06:19,Medium,Under Investigation
+Thudiyalur,Vehicle Theft,11.074518,76.936844,2024-07-02,09:15,Medium,Under Investigation
+Thudiyalur,Eve Teasing,11.084799,76.936375,2024-10-13,21:26,Medium,Resolved
+Thudiyalur,Theft,11.075639,76.939373,2024-05-01,20:51,Medium,Resolved
+Saravanampatti,Vehicle Theft,11.087028,76.993305,2024-01-13,08:59,Medium,Under Investigation
+Saravanampatti,Vehicle Theft,11.083266,76.999539,2024-12-08,20:51,Medium,Open
+Saravanampatti,Vandalism,11.078052,76.999139,2024-12-25,06:55,Low,Open
+Kovaipudur,Vehicle Theft,10.936513,76.954288,2024-04-23,08:58,Medium,Under Investigation
+Kovaipudur,Theft,10.939702,76.953129,2024-04-26,09:42,Medium,Open
+Kovaipudur,Theft,10.933183,76.956724,2024-05-22,20:49,Medium,Open
+Sulur,Eve Teasing,11.022249,77.121438,2024-09-17,13:53,Medium,Under Investigation
+Sulur,Fraud,11.018889,77.126291,2024-02-29,20:16,Low,Open
+Aerodrome,Theft,11.031731,77.036999,2024-01-20,06:27,Medium,Under Investigation
+Aerodrome,Vandalism,11.029745,77.039518,2024-06-09,14:32,Low,Open
+Kavundampalayam,Theft,11.036742,76.966092,2024-04-07,10:45,Medium,Under Investigation
+Kavundampalayam,Theft,11.037291,76.968641,2024-10-02,18:47,Medium,Resolved
+Ondipudur,Vandalism,11.000241,77.04065,2024-07-05,14:42,Low,Resolved
+Ondipudur,Theft,10.993093,77.040362,2024-06-09,17:07,Medium,Resolved
+Chettipalayam,Theft,11.063096,76.916528,2024-09-16,12:26,Medium,Under Investigation
+Perur,Eve Teasing,10.967095,76.94692,2024-05-31,16:12,Medium,Under Investigation
+Vellalur,Vehicle Theft,11.013807,77.080662,2024-12-12,18:11,Medium,Under Investigation
+Kinathukadavu,Theft,10.920356,76.926902,2024-07-26,16:00,Medium,Under Investigation
+Annur,Vandalism,11.215117,77.104767,2024-08-08,19:38,Low,Under Investigation
